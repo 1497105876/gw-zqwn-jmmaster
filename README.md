@@ -4,6 +4,8 @@
 
 本页面可用于手游《最强蜗牛》中的「解码大师」小游戏。
 
+**在线试玩**：<https://1497105876.github.io/gw-zqwn-jmmaster/>
+
 <p align="center">
   <img src="preview.png" alt="浅色主题" width="49%">
   <img src="preview-dark.png" alt="深色主题" width="49%">
@@ -50,12 +52,15 @@ python -m http.server 8000
 # 打开 http://localhost:8000
 ```
 
-## 部署到 GitHub Pages
+## 部署
 
-1. 新建一个公开仓库，名字用英文，比如 `decode-master`（GitHub 仓库名不支持中文）。
-2. 把 `index.html`、`README.md`、`preview.png`、`preview-dark.png` 上传到仓库根目录。
-3. 打开仓库 **Settings → Pages**，Source 选 **Deploy from a branch**，分支选 `main`、目录选 `/ (root)`，保存。
-4. 一两分钟后访问 `https://<你的用户名>.github.io/decode-master/`。
+已部署在 GitHub Pages：
+
+- 站点：<https://1497105876.github.io/gw-zqwn-jmmaster/>
+- 仓库：<https://github.com/1497105876/gw-zqwn-jmmaster>
+- 配置：公开仓库，`main` 分支根目录，Pages 为 Deploy from a branch，无需构建。
+
+想自己部署一份，步骤是：新建公开仓库（名字用英文），把 `index.html`、`README.md`、`preview.png`、`preview-dark.png` 放到仓库根目录，再到 **Settings → Pages** 选 **Deploy from a branch**、`main` / `/ (root)`，一两分钟后即可访问。
 
 命令行方式：
 
@@ -65,7 +70,7 @@ git init
 git add index.html README.md preview.png preview-dark.png
 git commit -m "feat: 解码大师"
 git branch -M main
-git remote add origin https://github.com/<你的用户名>/decode-master.git
+git remote add origin https://github.com/<你的用户名>/<仓库名>.git
 git push -u origin main
 ```
 
